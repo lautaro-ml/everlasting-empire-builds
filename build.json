@@ -1,0 +1,29 @@
+{
+ "v": 1,
+ "build": "b0f30eec2157",
+ "shell": 1,
+ "app": "0.2.0",
+ "packs": [
+  {
+   "name": "audio",
+   "file": "audio-b3d7eb4b8f10.pck",
+   "sha256": "b3d7eb4b8f10c487367839c0b011dbad5edd0c28012b67154f6ecd169ed4e578",
+   "size": 68781572,
+   "content": "ca8569b88132eed6d22f595e45802d788ba44174280e34b74c412430450b2a8b"
+  },
+  {
+   "name": "art",
+   "file": "art-5c05b4ef7210.pck",
+   "sha256": "5c05b4ef7210c242d205beb24fc850c7b8bad5cb2497c0d5276254d312d1b2ab",
+   "size": 48352088,
+   "content": "d14ab25bbddbab284f1fda02d461176296843e2ce01570172fb2a43fe3bb513c"
+  },
+  {
+   "name": "code",
+   "file": "code-d59fbec873e1.pck",
+   "sha256": "d59fbec873e1ce0e73936cba1baa4c3bb55beb8146400b32d0a2d41d44a3c0f0",
+   "size": 7370580,
+   "content": "4ad0e4b6ed9e06527b1b4b822280a724209cb4de818358cfe9dd19c796a4f8ed"
+  }
+ ]
+}
